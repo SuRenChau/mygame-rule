@@ -1,4 +1,4 @@
-#!name = SideStore Loopback
+#!name = Loopback
 #!desc = 用 Loon 替代 LocalDevVPN，实现 10.7.0.1 回环
 #!loon_version = 3.5.3(1007)
 
